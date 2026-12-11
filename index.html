@@ -1,0 +1,1917 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>หินเจียรไฟฟ้า 4 นิ้ว - WELDING BY BAO SAKON</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700;800;900&family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #071122;
+      --bg-card: #0e1e38;
+      --bg-card-2: #14284a;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border-subtle: rgba(148, 163, 184, 0.2);
+
+      --green-1: #4ade80;
+      --green-2: #16a34a;
+      --green-3: #052e16;
+
+      --amber-1: #fde047;
+      --amber-2: #f59e0b;
+      --amber-3: #451a03;
+
+      --blue-1: #67e8f9;
+      --blue-2: #0284c7;
+      --blue-3: #082f49;
+
+      --red-1: #fca5a5;
+      --red-2: #ef4444;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #040914;
+      color: var(--text-main);
+      font-family: 'Prompt', 'Kanit', sans-serif;
+      min-height: 100vh;
+    }
+
+    .app-shell {
+      max-width: 480px;
+      margin: 0 auto;
+      min-height: 100vh;
+      background: var(--bg-dark);
+      position: relative;
+      box-shadow: 0 0 40px rgba(0, 0, 0, 0.75);
+      overflow-x: hidden;
+    }
+
+    /* ==================== PAGE 1: COVER ==================== */
+    .cover-page {
+      min-height: 100vh;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 16px 16px 24px;
+      background:
+        radial-gradient(circle at 50% 18%, rgba(37, 99, 235, 0.45), transparent 55%),
+        radial-gradient(circle at 80% 45%, rgba(245, 158, 11, 0.22), transparent 45%),
+        linear-gradient(180deg, #071936 0%, #091d3f 42%, #050f24 75%, #030814 100%);
+      overflow: hidden;
+    }
+
+    .cover-bg-image {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      opacity: 0.34;
+      filter: contrast(1.1) saturate(1.15);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .cover-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(5, 16, 38, 0.68) 0%,
+        rgba(7, 22, 51, 0.32) 38%,
+        rgba(5, 14, 34, 0.72) 68%,
+        rgba(3, 8, 20, 0.96) 100%
+      );
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .cover-content {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      min-height: calc(100vh - 40px);
+      justify-content: space-between;
+    }
+
+    .cover-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .cover-tool-btn {
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #e2e8f0;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      font-family: 'Kanit', sans-serif;
+      cursor: pointer;
+      backdrop-filter: blur(8px);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .cover-tool-btn:active {
+      transform: scale(0.97);
+    }
+
+    .cover-hero-title {
+      text-align: center;
+      margin-top: 8px;
+      position: relative;
+    }
+
+    .gear-ring-deco {
+      width: 148px;
+      height: 148px;
+      border-radius: 50%;
+      border: 10px dashed rgba(148, 163, 184, 0.22);
+      position: absolute;
+      left: 50%;
+      top: -12px;
+      transform: translateX(-50%);
+      pointer-events: none;
+    }
+
+    .title-main-th {
+      position: relative;
+      font-family: 'Kanit', sans-serif;
+      font-weight: 900;
+      font-size: 46px;
+      line-height: 1.02;
+      letter-spacing: 0.5px;
+      background: linear-gradient(180deg, #ffffff 0%, #bae6fd 42%, #38bdf8 72%, #0369a1 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 4px 0 #082f49) drop-shadow(0 8px 18px rgba(14, 165, 233, 0.65));
+      margin: 0;
+    }
+
+    .title-sub-inch {
+      position: relative;
+      font-family: 'Kanit', sans-serif;
+      font-weight: 900;
+      font-size: 54px;
+      line-height: 0.98;
+      margin-top: 2px;
+      background: linear-gradient(180deg, #fef9c3 0%, #facc15 45%, #ea580c 85%, #9a3412 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 4px 0 #431407) drop-shadow(0 8px 20px rgba(245, 158, 11, 0.7));
+    }
+
+    .brand-ribbon {
+      margin: 10px auto 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 18px;
+      background: linear-gradient(90deg, #eab308 0%, #eab308 14px, #1e293b 14px, #475569 50%, #1e293b calc(100% - 14px), #eab308 calc(100% - 14px), #eab308 100%);
+      border: 2px solid #cbd5e1;
+      border-radius: 6px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.65);
+    }
+
+    .brand-ribbon span {
+      font-family: 'Kanit', sans-serif;
+      font-weight: 800;
+      font-style: italic;
+      font-size: 15px;
+      letter-spacing: 0.8px;
+      color: #f8fafc;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.9);
+    }
+
+    /* Center Grinder Visual Showcase */
+    .grinder-showcase {
+      position: relative;
+      height: 185px;
+      margin: 10px 0 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .spark-glow {
+      position: absolute;
+      width: 250px;
+      height: 110px;
+      background: radial-gradient(circle, rgba(251, 191, 36, 0.55) 0%, rgba(56, 189, 248, 0.25) 55%, transparent 75%);
+      filter: blur(12px);
+      bottom: 18px;
+      left: 16px;
+    }
+
+    .grinder-svg-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 370px;
+      height: 175px;
+      filter: drop-shadow(0 14px 20px rgba(0, 0, 0, 0.85));
+    }
+
+    /* 3 Glowing Status Buttons on Cover */
+    .cover-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      margin-top: 4px;
+    }
+
+    .neon-pill-btn {
+      width: 100%;
+      border: none;
+      background: transparent;
+      padding: 0;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      position: relative;
+      transition: transform 0.14s ease, filter 0.14s ease;
+    }
+
+    .neon-pill-btn:active {
+      transform: scale(0.975);
+      filter: brightness(1.12);
+    }
+
+    .neon-badge-circle {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      z-index: 3;
+      flex-shrink: 0;
+      border: 3px solid #ffffff;
+    }
+
+    .neon-bar-body {
+      flex: 1;
+      height: 54px;
+      margin-left: -14px;
+      padding: 0 16px 0 24px;
+      border-radius: 0 12px 12px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      z-index: 2;
+      clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 0 100%);
+    }
+
+    .neon-bar-label {
+      font-family: 'Kanit', sans-serif;
+      font-weight: 800;
+      font-size: 21px;
+      color: #ffffff;
+      text-shadow: 0 2px 5px rgba(0, 0, 0, 0.85), 0 0 12px rgba(255, 255, 255, 0.35);
+      letter-spacing: 0.2px;
+      text-align: left;
+    }
+
+    .neon-count-pill {
+      background: rgba(2, 6, 23, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      color: #ffffff;
+      font-family: 'Kanit', sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-right: 10px;
+      white-space: nowrap;
+    }
+
+    /* Green Button */
+    .btn-green .neon-badge-circle {
+      background: radial-gradient(circle at 32% 28%, #bbf7d0, #22c55e 55%, #14532d 100%);
+      box-shadow: 0 0 18px rgba(74, 222, 128, 0.9), inset 0 2px 6px rgba(255, 255, 255, 0.8);
+    }
+    .btn-green .neon-bar-body {
+      background: linear-gradient(180deg, #475569 0%, #1e293b 48%, #0f172a 100%);
+      border-top: 2.5px solid #4ade80;
+      border-bottom: 2.5px solid #22c55e;
+      box-shadow: 0 0 16px rgba(34, 197, 94, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+    }
+
+    /* Amber/Gold Button */
+    .btn-amber .neon-badge-circle {
+      background: radial-gradient(circle at 32% 28%, #fef08a, #f59e0b 58%, #78350f 100%);
+      box-shadow: 0 0 18px rgba(251, 191, 36, 0.9), inset 0 2px 6px rgba(255, 255, 255, 0.85);
+    }
+    .btn-amber .neon-bar-body {
+      background: linear-gradient(180deg, #64748b 0%, #334155 48%, #0f172a 100%);
+      border-top: 2.5px solid #fde047;
+      border-bottom: 2.5px solid #f59e0b;
+      box-shadow: 0 0 16px rgba(245, 158, 11, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+    }
+
+    /* Cyan/Blue Button */
+    .btn-blue .neon-badge-circle {
+      background: radial-gradient(circle at 32% 28%, #cffafe, #06b6d4 58%, #164e63 100%);
+      box-shadow: 0 0 18px rgba(34, 211, 238, 0.9), inset 0 2px 6px rgba(255, 255, 255, 0.85);
+    }
+    .btn-blue .neon-bar-body {
+      background: linear-gradient(180deg, #475569 0%, #1e293b 48%, #0f172a 100%);
+      border-top: 2.5px solid #67e8f9;
+      border-bottom: 2.5px solid #0284c7;
+      box-shadow: 0 0 16px rgba(14, 165, 233, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+    }
+
+    .cover-bottom-bar {
+      margin-top: 14px;
+      padding-top: 10px;
+      border-top: 2px solid #eab308;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: #cbd5e1;
+    }
+
+    /* ==================== PAGE 2: SYSTEM PAGE ==================== */
+    .page2-wrap {
+      min-height: 100vh;
+      padding-bottom: 36px;
+      background: linear-gradient(180deg, #09152b 0%, #071122 100%);
+    }
+
+    .p2-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(9, 21, 43, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .back-cover-btn {
+      background: #1e293b;
+      color: #f8fafc;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-family: 'Kanit', sans-serif;
+      font-weight: 600;
+      font-size: 13px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .p2-title-box {
+      text-align: center;
+      flex: 1;
+    }
+
+    .p2-badge-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 1px 8px;
+      border-radius: 999px;
+      margin-bottom: 2px;
+    }
+
+    .p2-main-title {
+      font-family: 'Kanit', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      margin: 0;
+      color: #ffffff;
+    }
+
+    .add-unit-btn {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #090d16;
+      border: none;
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-family: 'Kanit', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .p2-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      padding: 10px 14px 4px;
+    }
+
+    .p2-tab-btn {
+      background: #0f1f3a;
+      color: #cbd5e1;
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 11px;
+      padding: 8px 4px;
+      font-family: 'Kanit', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+      line-height: 1.25;
+      transition: all 0.15s ease;
+    }
+
+    .p2-tab-btn.active-usable {
+      background: linear-gradient(135deg, #16a34a, #15803d);
+      color: #ffffff;
+      border-color: #86efac;
+      box-shadow: 0 4px 14px rgba(34, 197, 94, 0.35);
+    }
+
+    .p2-tab-btn.active-repair {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #090d16;
+      border-color: #fde047;
+      box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
+    }
+
+    .p2-tab-btn.active-all {
+      background: linear-gradient(135deg, #0284c7, #0369a1);
+      color: #ffffff;
+      border-color: #67e8f9;
+      box-shadow: 0 4px 14px rgba(14, 165, 233, 0.35);
+    }
+
+    .p2-tab-btn.active-history {
+      background: linear-gradient(135deg, #7c3aed, #5b21b6);
+      color: #ffffff;
+      border-color: #c4b5fd;
+      box-shadow: 0 4px 14px rgba(139, 92, 246, 0.35);
+    }
+
+    .p2-body {
+      padding: 12px 14px;
+    }
+
+    .section-banner {
+      border-radius: 16px;
+      padding: 14px;
+      margin-bottom: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .banner-usable {
+      background: linear-gradient(135deg, rgba(22, 163, 74, 0.22), rgba(15, 23, 42, 0.92));
+      border-color: rgba(74, 222, 128, 0.45);
+    }
+
+    .banner-repair {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.22), rgba(15, 23, 42, 0.92));
+      border-color: rgba(251, 191, 36, 0.45);
+    }
+
+    .banner-all {
+      background: linear-gradient(135deg, rgba(2, 132, 199, 0.24), rgba(15, 23, 42, 0.92));
+      border-color: rgba(103, 232, 249, 0.45);
+    }
+
+    .banner-history {
+      background: linear-gradient(135deg, rgba(124, 58, 237, 0.24), rgba(15, 23, 42, 0.92));
+      border-color: rgba(196, 181, 253, 0.45);
+    }
+
+    .code-chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 10px;
+    }
+
+    .code-chip {
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-family: 'Kanit', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      color: #f8fafc;
+    }
+
+    .unit-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 12px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .unit-left {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      cursor: pointer;
+      flex: 1;
+      min-width: 0;
+    }
+
+    .unit-code-box {
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Kanit', sans-serif;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    .code-usable {
+      background: rgba(34, 197, 94, 0.18);
+      border: 1.5px solid #4ade80;
+      color: #86efac;
+    }
+
+    .code-repair {
+      background: rgba(245, 158, 11, 0.18);
+      border: 1.5px solid #fbbf24;
+      color: #fde047;
+    }
+
+    .code-broken {
+      background: rgba(239, 68, 68, 0.18);
+      border: 1.5px solid #f87171;
+      color: #fca5a5;
+    }
+
+    .unit-meta {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .unit-name-line {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .unit-code-title {
+      font-family: 'Kanit', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      color: #ffffff;
+    }
+
+    .pill-status {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .pill-usable {
+      background: rgba(34, 197, 94, 0.2);
+      color: #86efac;
+      border: 1px solid rgba(74, 222, 128, 0.45);
+    }
+
+    .pill-repair {
+      background: rgba(245, 158, 11, 0.2);
+      color: #fde047;
+      border: 1px solid rgba(251, 191, 36, 0.45);
+    }
+
+    .pill-broken {
+      background: rgba(239, 68, 68, 0.2);
+      color: #fca5a5;
+      border: 1px solid rgba(248, 113, 113, 0.45);
+    }
+
+    .unit-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 3px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .unit-date-tag {
+      display: inline-block;
+      margin-top: 5px;
+      font-size: 11px;
+      font-weight: 600;
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.14);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .action-mini-btn {
+      border: none;
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-family: 'Kanit', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .btn-to-repair {
+      background: rgba(245, 158, 11, 0.18);
+      color: #fde047;
+      border: 1px solid rgba(251, 191, 36, 0.5);
+    }
+
+    .btn-done-repair {
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: #ffffff;
+      box-shadow: 0 3px 10px rgba(34, 197, 94, 0.35);
+    }
+
+    /* Table for All / Line Summary */
+    .line-table-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+
+    table.grinder-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    table.grinder-table th {
+      background: #162a4d;
+      color: #e2e8f0;
+      font-family: 'Kanit', sans-serif;
+      font-weight: 700;
+      padding: 10px 6px;
+      text-align: center;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+    }
+
+    table.grinder-table th:first-child,
+    table.grinder-table td:first-child {
+      text-align: left;
+      padding-left: 12px;
+    }
+
+    table.grinder-table td {
+      padding: 9px 6px;
+      text-align: center;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+      color: #f1f5f9;
+    }
+
+    table.grinder-table tr.total-row td {
+      background: rgba(2, 132, 199, 0.22);
+      font-family: 'Kanit', sans-serif;
+      font-weight: 800;
+      font-size: 14px;
+      color: #ffffff;
+      border-top: 2px solid #38bdf8;
+      border-bottom: none;
+    }
+
+    .num-badge-green {
+      color: #86efac;
+      font-weight: 700;
+    }
+
+    .num-badge-red {
+      color: #fca5a5;
+      font-weight: 700;
+    }
+
+    .num-badge-amber {
+      color: #fde047;
+      font-weight: 700;
+    }
+
+    /* History Card */
+    .history-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+
+    .history-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .history-code {
+      font-family: 'Kanit', sans-serif;
+      font-weight: 800;
+      font-size: 15px;
+      color: #ffffff;
+    }
+
+    .history-badge-open {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.2);
+      color: #fde047;
+      border: 1px solid rgba(251, 191, 36, 0.45);
+    }
+
+    .history-badge-done {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.2);
+      color: #86efac;
+      border: 1px solid rgba(74, 222, 128, 0.45);
+    }
+
+    .history-dates {
+      font-size: 12px;
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+
+    .history-note {
+      font-size: 12px;
+      color: #94a3b8;
+      margin-top: 4px;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.82);
+      backdrop-filter: blur(5px);
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.show {
+      display: flex;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 420px;
+      background: #0f1f3a;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      border-radius: 18px;
+      padding: 16px;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.75);
+      max-height: 88vh;
+      overflow-y: auto;
+    }
+
+    .modal-title {
+      font-family: 'Kanit', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      margin: 0 0 12px;
+      color: #ffffff;
+    }
+
+    .form-group {
+      margin-bottom: 11px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 600;
+      color: #cbd5e1;
+      margin-bottom: 4px;
+    }
+
+    .form-input, .form-select, .form-textarea {
+      width: 100%;
+      background: #081224;
+      color: #f8fafc;
+      border: 1px solid rgba(148, 163, 184, 0.32);
+      border-radius: 10px;
+      padding: 9px 11px;
+      font-family: 'Prompt', sans-serif;
+      font-size: 14px;
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .btn-primary-save {
+      flex: 1;
+      background: linear-gradient(135deg, #22c55e, #16a34a);
+      color: #ffffff;
+      border: none;
+      border-radius: 11px;
+      padding: 10px;
+      font-family: 'Kanit', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .btn-cancel-modal {
+      background: #1e293b;
+      color: #e2e8f0;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      border-radius: 11px;
+      padding: 10px 14px;
+      font-family: 'Kanit', sans-serif;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .toast-box {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: #1e293b;
+      color: #ffffff;
+      border: 1px solid #38bdf8;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      z-index: 90;
+      opacity: 0;
+      transition: all 0.25s ease;
+      white-space: nowrap;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+    }
+
+    .toast-box.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- ==================== PAGE 1: COVER ==================== -->
+    <section id="page1Cover" class="cover-page">
+      <div id="coverBgImage" class="cover-bg-image"></div>
+      <div class="cover-overlay"></div>
+
+      <div class="cover-content">
+        <div>
+          <div class="cover-topbar">
+            <label class="cover-tool-btn" for="coverUploadInput">
+              🖼️ เปลี่ยนรูปปก
+            </label>
+            <input type="file" id="coverUploadInput" accept="image/*" class="hidden" onchange="handleCoverUpload(event)" />
+
+            <button type="button" class="cover-tool-btn" onclick="openPage2('history')">
+              📜 ประวัติซ่อม (<span id="coverHistoryCount">0</span>)
+            </button>
+          </div>
+
+          <div class="cover-hero-title">
+            <div class="gear-ring-deco"></div>
+            <h1 class="title-main-th">หินเจียรไฟฟ้า</h1>
+            <div class="title-sub-inch">4 นิ้ว</div>
+            <div class="brand-ribbon">
+              <span>WELDING BY BAO SAKON</span>
+            </div>
+          </div>
+
+          <div class="grinder-showcase">
+            <div class="spark-glow"></div>
+            <div class="grinder-svg-wrap">
+              <svg viewBox="0 0 420 205" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                <!-- Sparks -->
+                <g stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round">
+                  <line x1="88" y1="138" x2="36" y2="112" />
+                  <line x1="92" y1="145" x2="28" y2="144" />
+                  <line x1="95" y1="152" x2="42" y2="172" />
+                  <line x1="84" y1="130" x2="48" y2="88" />
+                </g>
+                <g fill="#fef08a">
+                  <circle cx="32" cy="110" r="2.8" />
+                  <circle cx="22" cy="144" r="3.2" />
+                  <circle cx="44" cy="84" r="2.5" />
+                  <circle cx="58" cy="175" r="2.5" />
+                </g>
+
+                <!-- Grinding Disc -->
+                <ellipse cx="96" cy="154" rx="56" ry="18" fill="#1e293b" stroke="#64748b" stroke-width="2" />
+                <ellipse cx="96" cy="151" rx="46" ry="13" fill="#334155" stroke="#94a3b8" stroke-width="1.5" />
+                <ellipse cx="96" cy="150" rx="14" ry="5" fill="#dc2626" />
+
+                <!-- Guard -->
+                <path d="M72 118 Q128 112 146 144 L92 148 Q68 142 72 118 Z" fill="#475569" stroke="#cbd5e1" stroke-width="2" />
+
+                <!-- Gear Head -->
+                <path d="M118 96 L186 86 L192 138 L122 142 Q106 122 118 96 Z" fill="url(#metalHead)" stroke="#e2e8f0" stroke-width="2" />
+                <rect x="136" y="76" width="32" height="14" rx="4" fill="#94a3b8" stroke="#f8fafc" stroke-width="1.5" />
+
+                <!-- Side Handle -->
+                <path d="M156 126 L186 164 L214 152 L178 114 Z" fill="#1e293b" stroke="#64748b" stroke-width="2" />
+
+                <!-- Main Blue Motor Body -->
+                <rect x="186" y="88" width="138" height="48" rx="12" fill="url(#blueMotor)" stroke="#7dd3fc" stroke-width="2" />
+                <!-- Vent slots -->
+                <g fill="#082f49">
+                  <rect x="206" y="96" width="5" height="18" rx="2" />
+                  <rect x="215" y="96" width="5" height="18" rx="2" />
+                  <rect x="224" y="96" width="5" height="18" rx="2" />
+                  <rect x="233" y="96" width="5" height="18" rx="2" />
+                </g>
+
+                <!-- Rear Grip & Cord -->
+                <rect x="322" y="94" width="54" height="36" rx="10" fill="#1e293b" stroke="#94a3b8" stroke-width="2" />
+                <path d="M376 112 Q402 112 406 145 Q408 168 388 182" fill="none" stroke="#0f172a" stroke-width="7" stroke-linecap="round" />
+                <path d="M376 112 Q402 112 406 145 Q408 168 388 182" fill="none" stroke="#475569" stroke-width="2.5" stroke-linecap="round" />
+
+                <defs>
+                  <linearGradient id="blueMotor" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#38bdf8" />
+                    <stop offset="45%" stop-color="#0284c7" />
+                    <stop offset="100%" stop-color="#0c4a6e" />
+                  </linearGradient>
+                  <linearGradient id="metalHead" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#f1f5f9" />
+                    <stop offset="50%" stop-color="#94a3b8" />
+                    <stop offset="100%" stop-color="#334155" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Glowing Links to Page 2 -->
+        <div class="cover-actions">
+          <button type="button" class="neon-pill-btn btn-green" onclick="openPage2('usable')">
+            <div class="neon-badge-circle">
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <div class="neon-bar-body">
+              <span class="neon-bar-label">สถานะที่ใช้งานได้</span>
+              <span id="coverUsableCount" class="neon-count-pill">11 ตัว</span>
+            </div>
+          </button>
+
+          <button type="button" class="neon-pill-btn btn-amber" onclick="openPage2('repair')">
+            <div class="neon-badge-circle">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="#ffffff">
+                <path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/>
+              </svg>
+            </div>
+            <div class="neon-bar-body">
+              <span class="neon-bar-label">สถานะส่งซ่อม</span>
+              <span id="coverRepairCount" class="neon-count-pill">5 ตัว</span>
+            </div>
+          </button>
+
+          <button type="button" class="neon-pill-btn btn-blue" onclick="openPage2('all')">
+            <div class="neon-badge-circle">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4">
+                <ellipse cx="12" cy="7" rx="8" ry="3.2"></ellipse>
+                <path d="M4 7v4c0 1.8 3.6 3.2 8 3.2s8-1.4 8-3.2V7"></path>
+                <path d="M4 11v4c0 1.8 3.6 3.2 8 3.2s8-1.4 8-3.2v-4"></path>
+                <path d="M4 15v2c0 1.8 3.6 3.2 8 3.2s8-1.4 8-3.2v-2"></path>
+              </svg>
+            </div>
+            <div class="neon-bar-body">
+              <span class="neon-bar-label">จำนวนหินเจียรทั้งหมด</span>
+              <span id="coverTotalCount" class="neon-count-pill">16 ตัว</span>
+            </div>
+          </button>
+        </div>
+
+        <div class="cover-bottom-bar">
+          <span>หน้า 2 · หินเจียรไฟฟ้า (Line A - K)</span>
+          <button type="button" class="cover-tool-btn" style="padding:4px 10px; font-size:11px;" onclick="resetDefaultData()">
+            รีเซ็ตค่าเริ่มต้น
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAGE 2: SYSTEM ==================== -->
+    <section id="page2System" class="page2-wrap hidden">
+      <div class="p2-header">
+        <button type="button" class="back-cover-btn" onclick="goBackCover()">
+          ← หน้าปก
+        </button>
+        <div class="p2-title-box">
+          <div class="p2-badge-tag">หน้า 2 · WELDING BY BAO SAKON</div>
+          <h2 class="p2-main-title">หินเจียรไฟฟ้า</h2>
+        </div>
+        <button type="button" class="add-unit-btn" onclick="openAddUnitModal()">
+          + เพิ่มตัว
+        </button>
+      </div>
+
+      <div class="p2-tabs">
+        <button type="button" id="tabBtn-usable" class="p2-tab-btn" onclick="switchPage2Tab('usable')">
+          ใช้งานได้<br><span id="tabUsableNum">(11)</span>
+        </button>
+        <button type="button" id="tabBtn-repair" class="p2-tab-btn" onclick="switchPage2Tab('repair')">
+          กำลังส่งซ่อม<br><span id="tabRepairNum">(5)</span>
+        </button>
+        <button type="button" id="tabBtn-all" class="p2-tab-btn" onclick="switchPage2Tab('all')">
+          ทั้งหมด/Line<br><span id="tabAllNum">(16)</span>
+        </button>
+        <button type="button" id="tabBtn-history" class="p2-tab-btn" onclick="switchPage2Tab('history')">
+          ประวัติซ่อม<br><span id="tabHistoryNum">(0)</span>
+        </button>
+      </div>
+
+      <div id="page2Content" class="p2-body"></div>
+    </section>
+  </div>
+
+  <!-- Modal: Send to Repair -->
+  <div id="sendRepairModal" class="modal-backdrop">
+    <div class="modal-card">
+      <h3 class="modal-title" id="sendRepairModalTitle">ส่งซ่อมหินเจียร</h3>
+      <input type="hidden" id="sendRepairUnitId" />
+      <div class="form-group">
+        <label class="form-label">วันที่ส่งซ่อม</label>
+        <input type="date" id="sendRepairDateInput" class="form-input" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">อาการเสีย / รายละเอียดส่งซ่อม</label>
+        <textarea id="sendRepairNoteInput" rows="2" class="form-textarea" placeholder="เช่น ทุ่นไหม้, แปรงถ่านหมด, สวิตช์ค้าง"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn-cancel-modal" onclick="closeModal('sendRepairModal')">ยกเลิก</button>
+        <button type="button" class="btn-primary-save" onclick="confirmSendRepair()">ยืนยันส่งซ่อม</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Return from Repair -->
+  <div id="returnRepairModal" class="modal-backdrop">
+    <div class="modal-card">
+      <h3 class="modal-title" id="returnRepairModalTitle">รับกลับคืนหลังซ่อมเสร็จ</h3>
+      <input type="hidden" id="returnRepairUnitId" />
+      <div id="returnRepairSummaryBox" class="history-card" style="margin-bottom:12px;"></div>
+      <div class="form-group">
+        <label class="form-label">วันที่รับกลับคืน</label>
+        <input type="date" id="returnRepairDateInput" class="form-input" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">บันทึกการซ่อม / อะไหล่ที่เปลี่ยน (เก็บลงประวัติ)</label>
+        <textarea id="returnRepairNoteInput" rows="2" class="form-textarea" placeholder="เช่น เปลี่ยนแปรงถ่าน + ทุ่นใหม่ ทดสอบหมุนปกติ"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn-cancel-modal" onclick="closeModal('returnRepairModal')">ยกเลิก</button>
+        <button type="button" class="btn-primary-save" onclick="confirmReturnRepair()">ยืนยันรับกลับคืน</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Edit / Detail Unit -->
+  <div id="unitDetailModal" class="modal-backdrop">
+    <div class="modal-card">
+      <h3 class="modal-title" id="detailModalTitle">รายละเอียดหินเจียร</h3>
+      <input type="hidden" id="detailUnitId" />
+      <div class="form-group">
+        <label class="form-label">รหัสหินเจียร</label>
+        <input type="text" id="detailCodeInput" class="form-input" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">ไลน์ผลิต (Line)</label>
+        <select id="detailLineSelect" class="form-select">
+          <option value="A">Line A</option>
+          <option value="B">Line B</option>
+          <option value="C">Line C</option>
+          <option value="D">Line D</option>
+          <option value="G">Line G</option>
+          <option value="I">Line I</option>
+          <option value="K">Line K</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">สถานะปัจจุบัน</label>
+        <select id="detailStatusSelect" class="form-select">
+          <option value="usable">ใช้งานได้</option>
+          <option value="repair">กำลังส่งซ่อม</option>
+          <option value="broken">ใช้ไม่ได้</option>
+        </select>
+      </div>
+      <div id="detailRepairDateGroup" class="form-group">
+        <label class="form-label">วันที่ส่งซ่อม</label>
+        <input type="date" id="detailRepairDateInput" class="form-input" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">หมายเหตุ</label>
+        <input type="text" id="detailNoteInput" class="form-input" placeholder="หมายเหตุเพิ่มเติม" />
+      </div>
+      <div id="detailUnitHistoryList" style="margin-top:10px;"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-cancel-modal" onclick="closeModal('unitDetailModal')">ปิด</button>
+        <button type="button" class="btn-primary-save" onclick="saveUnitDetail()">บันทึกข้อมูล</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Add Unit -->
+  <div id="addUnitModal" class="modal-backdrop">
+    <div class="modal-card">
+      <h3 class="modal-title">เพิ่มหินเจียรไฟฟ้าใหม่</h3>
+      <div class="form-group">
+        <label class="form-label">รหัสหินเจียร (เช่น A3, K4)</label>
+        <input type="text" id="newUnitCode" class="form-input" placeholder="กรอกรหัส" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">ไลน์ผลิต (Line)</label>
+        <select id="newUnitLine" class="form-select">
+          <option value="A">Line A</option>
+          <option value="B">Line B</option>
+          <option value="C">Line C</option>
+          <option value="D">Line D</option>
+          <option value="G">Line G</option>
+          <option value="I">Line I</option>
+          <option value="K">Line K</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">สถานะเริ่มต้น</label>
+        <select id="newUnitStatus" class="form-select">
+          <option value="usable">ใช้งานได้</option>
+          <option value="repair">กำลังส่งซ่อม</option>
+          <option value="broken">ใช้ไม่ได้</option>
+        </select>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn-cancel-modal" onclick="closeModal('addUnitModal')">ยกเลิก</button>
+        <button type="button" class="btn-primary-save" onclick="createNewUnit()">เพิ่มเข้าระบบ</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toastBox" class="toast-box"></div>
+
+  <script>
+    const STORAGE_KEY = 'BAO_SAKON_GRINDER_V2';
+    const COVER_IMG_KEY = 'BAO_SAKON_GRINDER_COVER_V2';
+    const LINE_ORDER = ['A', 'B', 'C', 'D', 'G', 'I', 'K'];
+
+    function todayISO() {
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, '0');
+      const d = String(now.getDate()).padStart(2, '0');
+      return `${y}-${m}-${d}`;
+    }
+
+    function formatThaiDate(isoStr) {
+      if (!isoStr) return '-';
+      const parts = isoStr.split('-');
+      if (parts.length !== 3) return isoStr;
+      const y = parseInt(parts[0], 10);
+      const m = parseInt(parts[1], 10) - 1;
+      const d = parseInt(parts[2], 10);
+      const dt = new Date(y, m, d);
+      if (isNaN(dt.getTime())) return isoStr;
+      return dt.toLocaleDateString('th-TH', {
+        day: 'numeric',
+        month: 'short',
+        year: '2-digit'
+      });
+    }
+
+    function calcDaysBetween(startISO, endISO) {
+      if (!startISO || !endISO) return null;
+      const s = new Date(startISO + 'T00:00:00');
+      const e = new Date(endISO + 'T00:00:00');
+      if (isNaN(s.getTime()) || isNaN(e.getTime())) return null;
+      const diff = Math.round((e - s) / (1000 * 60 * 60 * 24));
+      return diff < 0 ? 0 : diff;
+    }
+
+    function getDefaultState() {
+      const t = todayISO();
+      // 16 units matching Page 2 note:
+      // Repair (5): A1, A2, B1, D1, D2
+      // Usable (11): B2, C1, C2, D3, G1, G2, I1, I2, K1, K2, K3
+      // Line counts: A=2, B=2, C=2, D=3, G=2, I=2, K=3 => Total 16
+      const units = [
+        { id: 'u-a1', code: 'A1', line: 'A', status: 'repair', sentDate: t, repairNote: 'ส่งซ่อมบำรุง', note: '' },
+        { id: 'u-a2', code: 'A2', line: 'A', status: 'repair', sentDate: t, repairNote: 'ส่งซ่อมบำรุง', note: '' },
+        { id: 'u-b1', code: 'B1', line: 'B', status: 'repair', sentDate: t, repairNote: 'ส่งซ่อมบำรุง', note: '' },
+        { id: 'u-b2', code: 'B2', line: 'B', status: 'usable', sentDate: '', repairNote: '', note: '' },
+        { id: 'u-c1', code: 'C1', line: 'C', status: 'usable', sentDate: '', repairNote: '', note: '' },
+        { id: 'u-c2', code: 'C2', line: 'C', status: 'usable', sentDate: '', repairNote: '', note: '' },
+        { id: 'u-d1', code: 'D1', line: 'D', status: 'repair', sentDate: t, repairNote: 'ส่งซ่อมบำรุง', note: '' },
+        { id: 'u-d2', code: 'D2', line: 'D', status: 'repair', sentDate: t, repairNote: 'ส่งซ่อมบำรุง', note: '' },
+        { id: 'u-d3', code: 'D3', line: 'D', status: 'usable', sentDate: '', repairNote: '', note: '' },
+        { id: 'u-g1', code: 'G1', line: 'G', status: 'usable', sentDate: '', repairNote: '', note: '' },
+        { id: 'u-g2', code: 'G2', line: 'G', status: 'usable', sentDate: '', repairNote: '', note: '' },
+        { id: 'u-i1', code: 'I1', line: 'I', status: 'usable', sentDate: '', repairNote: '', note: '' },
+        { id: 'u-i2', code: 'I2', line: 'I', status: 'usable', sentDate: '', repairNote: '', note: '' },
+        { id: 'u-k1', code: 'K1', line: 'K', status: 'usable', sentDate: '', repairNote: '', note: '' },
+        { id: 'u-k2', code: 'K2', line: 'K', status: 'usable', sentDate: '', repairNote: '', note: '' },
+        { id: 'u-k3', code: 'K3', line: 'K', status: 'usable', sentDate: '', repairNote: '', note: '' }
+      ];
+
+      return {
+        units,
+        repairHistory: []
+      };
+    }
+
+    function normalizeState(raw) {
+      const fallback = getDefaultState();
+      if (!raw || !Array.isArray(raw.units) || raw.units.length === 0) {
+        return fallback;
+      }
+      const cleanUnits = raw.units.map((u, idx) => ({
+        id: u.id || `u-${idx}-${Date.now()}`,
+        code: String(u.code || '').trim() || `U${idx + 1}`,
+        line: LINE_ORDER.includes(u.line) ? u.line : 'A',
+        status: ['usable', 'repair', 'broken'].includes(u.status) ? u.status : 'usable',
+        sentDate: u.sentDate || (u.status === 'repair' ? todayISO() : ''),
+        repairNote: u.repairNote || '',
+        note: u.note || ''
+      }));
+
+      const cleanHistory = Array.isArray(raw.repairHistory) ? raw.repairHistory : [];
+      return {
+        units: cleanUnits,
+        repairHistory: cleanHistory
+      };
+    }
+
+    let appState = getDefaultState();
+    let currentTab = 'usable';
+
+    function loadState() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          appState = normalizeState(JSON.parse(saved));
+        } else {
+          appState = getDefaultState();
+        }
+      } catch (e) {
+        appState = getDefaultState();
+      }
+      saveState();
+      loadCoverImage();
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+      } catch (e) {
+        // ignore storage quota errors
+      }
+    }
+
+    function loadCoverImage() {
+      try {
+        const imgData = localStorage.getItem(COVER_IMG_KEY);
+        const el = document.getElementById('coverBgImage');
+        if (el) {
+          el.style.backgroundImage = imgData ? `url("${imgData}")` : 'none';
+        }
+      } catch (e) {
+        // ignore
+      }
+    }
+
+    function handleCoverUpload(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const result = e.target.result;
+        try {
+          localStorage.setItem(COVER_IMG_KEY, result);
+        } catch (err) {
+          // ignore
+        }
+        loadCoverImage();
+        showToast('อัปเดตรูปหน้าปกเรียบร้อยแล้ว');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function resetDefaultData() {
+      if (!confirm('รีเซ็ตข้อมูลหินเจียรกลับเป็นค่าเริ่มต้นตามบันทึกหน้า 2 หรือไม่?')) return;
+      appState = getDefaultState();
+      saveState();
+      refreshCounts();
+      if (!document.getElementById('page2System').classList.contains('hidden')) {
+        renderPage2();
+      }
+      showToast('รีเซ็ตข้อมูลเรียบร้อยแล้ว');
+    }
+
+    function showToast(msg) {
+      const box = document.getElementById('toastBox');
+      if (!box) return;
+      box.textContent = msg;
+      box.classList.add('show');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        box.classList.remove('show');
+      }, 2200);
+    }
+
+    function refreshCounts() {
+      const usableCount = appState.units.filter(u => u.status === 'usable').length;
+      const repairCount = appState.units.filter(u => u.status === 'repair').length;
+      const totalCount = appState.units.length;
+      const historyCount = appState.repairHistory.length;
+
+      const setTxt = (id, val) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = val;
+      };
+
+      setTxt('coverUsableCount', `${usableCount} ตัว`);
+      setTxt('coverRepairCount', `${repairCount} ตัว`);
+      setTxt('coverTotalCount', `${totalCount} ตัว`);
+      setTxt('coverHistoryCount', `${historyCount}`);
+
+      setTxt('tabUsableNum', `(${usableCount})`);
+      setTxt('tabRepairNum', `(${repairCount})`);
+      setTxt('tabAllNum', `(${totalCount})`);
+      setTxt('tabHistoryNum', `(${historyCount})`);
+    }
+
+    /* Navigation between Page 1 (Cover) and Page 2 (System) */
+    function openPage2(targetTab) {
+      currentTab = targetTab || 'usable';
+      const p1 = document.getElementById('page1Cover');
+      const p2 = document.getElementById('page2System');
+      if (p1) p1.classList.add('hidden');
+      if (p2) p2.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      refreshCounts();
+      switchPage2Tab(currentTab);
+    }
+
+    function goBackCover() {
+      const p1 = document.getElementById('page1Cover');
+      const p2 = document.getElementById('page2System');
+      if (p2) p2.classList.add('hidden');
+      if (p1) p1.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      refreshCounts();
+    }
+
+    function switchPage2Tab(tabName) {
+      currentTab = ['usable', 'repair', 'all', 'history'].includes(tabName) ? tabName : 'usable';
+      const tabs = ['usable', 'repair', 'all', 'history'];
+      tabs.forEach(t => {
+        const btn = document.getElementById(`tabBtn-${t}`);
+        if (!btn) return;
+        btn.className = 'p2-tab-btn';
+        if (t === currentTab) {
+          btn.classList.add(`active-${t}`);
+        }
+      });
+      renderPage2();
+    }
+
+    function renderPage2() {
+      refreshCounts();
+      const container = document.getElementById('page2Content');
+      if (!container) return;
+
+      if (currentTab === 'usable') {
+        container.innerHTML = renderUsableView();
+      } else if (currentTab === 'repair') {
+        container.innerHTML = renderRepairView();
+      } else if (currentTab === 'all') {
+        container.innerHTML = renderAllLinesView();
+      } else {
+        container.innerHTML = renderHistoryView();
+      }
+    }
+
+    function renderUsableView() {
+      const list = appState.units.filter(u => u.status === 'usable');
+      const chips = list.map(u => `<span class="code-chip">${escapeHtml(u.code)}</span>`).join('');
+
+      const cards = list.length > 0
+        ? list.map(u => `
+          <div class="unit-card">
+            <div class="unit-left" onclick="openUnitDetailModal('${u.id}')">
+              <div class="unit-code-box code-usable">
+                <span>${escapeHtml(u.code)}</span>
+              </div>
+              <div class="unit-meta">
+                <div class="unit-name-line">
+                  <span class="unit-code-title">รหัส ${escapeHtml(u.code)}</span>
+                  <span class="pill-status pill-usable">ใช้งานได้</span>
+                </div>
+                <div class="unit-sub">Line ${escapeHtml(u.line)}${u.note ? ` · ${escapeHtml(u.note)}` : ''}</div>
+              </div>
+            </div>
+            <button type="button" class="action-mini-btn btn-to-repair" onclick="openSendRepairModal('${u.id}')">
+              ส่งซ่อม
+            </button>
+          </div>
+        `).join('')
+        : `<div class="history-card" style="text-align:center; color:#94a3b8;">ไม่มีหินเจียรในสถานะใช้งานได้</div>`;
+
+      return `
+        <div class="section-banner banner-usable">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <div>
+              <div style="font-family:'Kanit',sans-serif; font-weight:800; font-size:17px; color:#86efac;">
+                สถานะที่ใช้งานได้
+              </div>
+              <div style="font-size:12px; color:#cbd5e1;">พร้อมใช้งานบนไลน์ผลิต</div>
+            </div>
+            <div style="font-family:'Kanit',sans-serif; font-weight:900; font-size:28px; color:#4ade80;">
+              ${list.length} <span style="font-size:14px;">ตัว</span>
+            </div>
+          </div>
+          <div class="code-chip-row">${chips || '<span style="font-size:12px; color:#94a3b8;">ไม่มีรหัส</span>'}</div>
+        </div>
+        ${cards}
+      `;
+    }
+
+    function renderRepairView() {
+      const list = appState.units.filter(u => u.status === 'repair');
+      const chips = list.map(u => `<span class="code-chip">${escapeHtml(u.code)}</span>`).join('');
+      const today = todayISO();
+
+      const cards = list.length > 0
+        ? list.map(u => {
+          const sentLabel = u.sentDate ? formatThaiDate(u.sentDate) : formatThaiDate(today);
+          const daysWait = calcDaysBetween(u.sentDate || today, today);
+          return `
+            <div class="unit-card">
+              <div class="unit-left" onclick="openUnitDetailModal('${u.id}')">
+                <div class="unit-code-box code-repair">
+                  <span>${escapeHtml(u.code)}</span>
+                </div>
+                <div class="unit-meta">
+                  <div class="unit-name-line">
+                    <span class="unit-code-title">รหัส ${escapeHtml(u.code)}</span>
+                    <span class="pill-status pill-repair">กำลังส่งซ่อม</span>
+                  </div>
+                  <div class="unit-sub">Line ${escapeHtml(u.line)}${u.repairNote ? ` · ${escapeHtml(u.repairNote)}` : ''}</div>
+                  <div class="unit-date-tag">
+                    📅 ส่งซ่อม: ${sentLabel}${daysWait !== null ? ` (${daysWait} วัน)` : ''}
+                  </div>
+                </div>
+              </div>
+              <button type="button" class="action-mini-btn btn-done-repair" onclick="openReturnRepairModal('${u.id}')">
+                ✓ ซ่อมเสร็จ
+              </button>
+            </div>
+          `;
+        }).join('')
+        : `<div class="history-card" style="text-align:center; color:#86efac;">ไม่มีหินเจียรที่กำลังส่งซ่อมครับ</div>`;
+
+      return `
+        <div class="section-banner banner-repair">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <div>
+              <div style="font-family:'Kanit',sans-serif; font-weight:800; font-size:17px; color:#fde047;">
+                กำลังส่งซ่อม (รวม)
+              </div>
+              <div style="font-size:12px; color:#cbd5e1;">แสดงวันที่ส่งซ่อมและรับกลับคืนเข้าประวัติ</div>
+            </div>
+            <div style="font-family:'Kanit',sans-serif; font-weight:900; font-size:28px; color:#fbbf24;">
+              ${list.length} <span style="font-size:14px;">ตัว</span>
+            </div>
+          </div>
+          <div class="code-chip-row">${chips || '<span style="font-size:12px; color:#94a3b8;">ไม่มีรายการส่งซ่อม</span>'}</div>
+        </div>
+        ${cards}
+      `;
+    }
+
+    function renderAllLinesView() {
+      let grandTotal = 0;
+      let grandUsable = 0;
+      let grandBroken = 0;
+      let grandRepair = 0;
+
+      const rowsHtml = LINE_ORDER.map(lineKey => {
+        const lineUnits = appState.units.filter(u => u.line === lineKey);
+        const total = lineUnits.length;
+        const usable = lineUnits.filter(u => u.status === 'usable').length;
+        const broken = lineUnits.filter(u => u.status === 'broken').length;
+        const repair = lineUnits.filter(u => u.status === 'repair').length;
+
+        grandTotal += total;
+        grandUsable += usable;
+        grandBroken += broken;
+        grandRepair += repair;
+
+        return `
+          <tr>
+            <td><strong>Line ${lineKey}</strong></td>
+            <td>มี ${total} ตัว</td>
+            <td class="num-badge-green">ใช้ได้ ${usable}</td>
+            <td class="num-badge-red">ใช้ไม่ได้ ${broken}</td>
+            <td class="num-badge-amber">ส่งซ่อม ${repair}</td>
+          </tr>
+        `;
+      }).join('');
+
+      const allCards = appState.units.map(u => {
+        const stLabel = u.status === 'usable' ? 'ใช้งานได้' : (u.status === 'repair' ? 'ส่งซ่อม' : 'ใช้ไม่ได้');
+        const stClass = u.status === 'usable' ? 'pill-usable' : (u.status === 'repair' ? 'pill-repair' : 'pill-broken');
+        const boxClass = u.status === 'usable' ? 'code-usable' : (u.status === 'repair' ? 'code-repair' : 'code-broken');
+        const dateInfo = u.status === 'repair' && u.sentDate
+          ? `<div class="unit-date-tag">📅 ส่งซ่อม: ${formatThaiDate(u.sentDate)}</div>`
+          : '';
+
+        return `
+          <div class="unit-card" onclick="openUnitDetailModal('${u.id}')">
+            <div class="unit-left">
+              <div class="unit-code-box ${boxClass}">
+                <span>${escapeHtml(u.code)}</span>
+              </div>
+              <div class="unit-meta">
+                <div class="unit-name-line">
+                  <span class="unit-code-title">รหัส ${escapeHtml(u.code)}</span>
+                  <span class="pill-status ${stClass}">${stLabel}</span>
+                </div>
+                <div class="unit-sub">Line ${escapeHtml(u.line)}${u.note ? ` · ${escapeHtml(u.note)}` : ''}</div>
+                ${dateInfo}
+              </div>
+            </div>
+            <span style="font-size:12px; color:#94a3b8;">แก้ไข ›</span>
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <div class="section-banner banner-all">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <div>
+              <div style="font-family:'Kanit',sans-serif; font-weight:800; font-size:17px; color:#67e8f9;">
+                จำนวนหินเจียรทั้งหมด (แยกตาม Line)
+              </div>
+              <div style="font-size:12px; color:#cbd5e1;">สรุปยอดรวมทุกไลน์การผลิต</div>
+            </div>
+            <div style="font-family:'Kanit',sans-serif; font-weight:900; font-size:28px; color:#38bdf8;">
+              ${grandTotal} <span style="font-size:14px;">ตัว</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="line-table-card">
+          <table class="grinder-table">
+            <thead>
+              <tr>
+                <th>ไลน์</th>
+                <th>มี</th>
+                <th>ใช้ได้</th>
+                <th>ใช้ไม่ได้</th>
+                <th>ส่งซ่อม</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${rowsHtml}
+              <tr class="total-row">
+                <td>รวม</td>
+                <td>${grandTotal} ตัว</td>
+                <td>${grandUsable}</td>
+                <td>${grandBroken}</td>
+                <td>${grandRepair}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div style="font-family:'Kanit',sans-serif; font-weight:700; font-size:15px; margin:12px 0 8px; color:#e2e8f0;">
+          รายการหินเจียรทั้งหมด (${appState.units.length} ตัว) — แตะเพื่อแก้ไข
+        </div>
+        ${allCards}
+      `;
+    }
+
+    function renderHistoryView() {
+      const openRepairs = appState.units.filter(u => u.status === 'repair');
+      const completed = appState.repairHistory;
+
+      const openHtml = openRepairs.map(u => `
+        <div class="history-card" style="border-color: rgba(251, 191, 36, 0.45);">
+          <div class="history-top">
+            <span class="history-code">รหัส ${escapeHtml(u.code)} (Line ${escapeHtml(u.line)})</span>
+            <span class="history-badge-open">กำลังส่งซ่อมอยู่</span>
+          </div>
+          <div class="history-dates">
+            📅 <strong>วันที่ส่งซ่อม:</strong> ${formatThaiDate(u.sentDate || todayISO())} · <strong>รับกลับคืน:</strong> ยังไม่รับคืน
+          </div>
+          ${u.repairNote ? `<div class="history-note">อาการ: ${escapeHtml(u.repairNote)}</div>` : ''}
+        </div>
+      `).join('');
+
+      const doneHtml = completed.length > 0
+        ? completed.map(h => {
+          const days = calcDaysBetween(h.sentDate, h.returnedDate);
+          return `
+            <div class="history-card" style="border-color: rgba(74, 222, 128, 0.35);">
+              <div class="history-top">
+                <span class="history-code">รหัส ${escapeHtml(h.code)} (Line ${escapeHtml(h.line)})</span>
+                <span class="history-badge-done">รับกลับคืนแล้ว</span>
+              </div>
+              <div class="history-dates">
+                📅 <strong>ส่งซ่อม:</strong> ${formatThaiDate(h.sentDate)} → <strong>รับกลับคืน:</strong> ${formatThaiDate(h.returnedDate)}
+                ${days !== null ? ` <span style="color:#86efac;">(${days} วัน)</span>` : ''}
+              </div>
+              <div class="history-note">
+                ${h.sentNote ? `อาการ: ${escapeHtml(h.sentNote)} · ` : ''}ผลการซ่อม: ${escapeHtml(h.returnNote || 'ซ่อมเรียบร้อยพร้อมใช้งาน')}
+              </div>
+            </div>
+          `;
+        }).join('')
+        : `<div class="history-card" style="text-align:center; color:#94a3b8;">ยังไม่มีประวัติการรับกลับคืน</div>`;
+
+      return `
+        <div class="section-banner banner-history">
+          <div style="font-family:'Kanit',sans-serif; font-weight:800; font-size:17px; color:#ddd6fe;">
+            ประวัติการส่งซ่อม & รับกลับคืน
+          </div>
+          <div style="font-size:12px; color:#cbd5e1; margin-top:2px;">
+            กำลังซ่อมอยู่ ${openRepairs.length} รายการ · รับกลับคืนแล้ว ${completed.length} รายการ
+          </div>
+        </div>
+
+        <div style="font-family:'Kanit',sans-serif; font-weight:700; font-size:14px; color:#fde047; margin-bottom:8px;">
+          รายการที่กำลังส่งซ่อม (${openRepairs.length})
+        </div>
+        ${openHtml || `<div class="history-card" style="color:#94a3b8; font-size:13px;">ไม่มีรายการค้างซ่อม</div>`}
+
+        <div style="font-family:'Kanit',sans-serif; font-weight:700; font-size:14px; color:#86efac; margin:14px 0 8px;">
+          ประวัติรับกลับคืนแล้ว (${completed.length})
+        </div>
+        ${doneHtml}
+      `;
+    }
+
+    /* Send to Repair Flow */
+    function openSendRepairModal(unitId) {
+      const unit = appState.units.find(u => u.id === unitId);
+      if (!unit) return;
+      document.getElementById('sendRepairUnitId').value = unit.id;
+      document.getElementById('sendRepairModalTitle').textContent = `ส่งซ่อมรหัส ${unit.code} (Line ${unit.line})`;
+      document.getElementById('sendRepairDateInput').value = unit.sentDate || todayISO();
+      document.getElementById('sendRepairNoteInput').value = unit.repairNote || '';
+      document.getElementById('sendRepairModal').classList.add('show');
+    }
+
+    function confirmSendRepair() {
+      const id = document.getElementById('sendRepairUnitId').value;
+      const sentDate = document.getElementById('sendRepairDateInput').value || todayISO();
+      const repairNote = document.getElementById('sendRepairNoteInput').value.trim();
+
+      const unit = appState.units.find(u => u.id === id);
+      if (!unit) return;
+
+      unit.status = 'repair';
+      unit.sentDate = sentDate;
+      unit.repairNote = repairNote || 'ส่งซ่อม';
+
+      saveState();
+      closeModal('sendRepairModal');
+      renderPage2();
+      showToast(`บันทึกส่งซ่อม ${unit.code} วันที่ ${formatThaiDate(sentDate)}`);
+    }
+
+    /* Return from Repair Flow */
+    function openReturnRepairModal(unitId) {
+      const unit = appState.units.find(u => u.id === unitId);
+      if (!unit) return;
+      const sentD = unit.sentDate || todayISO();
+      const retD = todayISO();
+      const days = calcDaysBetween(sentD, retD);
+
+      document.getElementById('returnRepairUnitId').value = unit.id;
+      document.getElementById('returnRepairModalTitle').textContent = `รับกลับคืนรหัส ${unit.code} (Line ${unit.line})`;
+      document.getElementById('returnRepairDateInput').value = retD;
+      document.getElementById('returnRepairNoteInput').value = '';
+
+      document.getElementById('returnRepairSummaryBox').innerHTML = `
+        <div style="font-size:13px; color:#e2e8f0;">
+          📅 <strong>วันที่ส่งซ่อม:</strong> ${formatThaiDate(sentD)}
+          ${days !== null ? `<span style="color:#fde047;">(รวม ${days} วัน)</span>` : ''}
+        </div>
+        ${unit.repairNote ? `<div style="font-size:12px; color:#94a3b8; margin-top:3px;">อาการ: ${escapeHtml(unit.repairNote)}</div>` : ''}
+      `;
+
+      document.getElementById('returnRepairModal').classList.add('show');
+    }
+
+    function confirmReturnRepair() {
+      const id = document.getElementById('returnRepairUnitId').value;
+      const returnedDate = document.getElementById('returnRepairDateInput').value || todayISO();
+      const returnNote = document.getElementById('returnRepairNoteInput').value.trim();
+
+      const unit = appState.units.find(u => u.id === id);
+      if (!unit) return;
+
+      const sentDate = unit.sentDate || todayISO();
+      const sentNote = unit.repairNote || '';
+
+      appState.repairHistory.unshift({
+        id: `hist-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+        unitId: unit.id,
+        code: unit.code,
+        line: unit.line,
+        sentDate,
+        returnedDate,
+        sentNote,
+        returnNote: returnNote || 'ซ่อมเสร็จพร้อมใช้งาน'
+      });
+
+      unit.status = 'usable';
+      unit.sentDate = '';
+      unit.repairNote = '';
+
+      saveState();
+      closeModal('returnRepairModal');
+      renderPage2();
+      showToast(`รับกลับคืน ${unit.code} วันที่ ${formatThaiDate(returnedDate)} แล้ว`);
+    }
+
+    /* Unit Detail & Edit */
+    function openUnitDetailModal(unitId) {
+      const unit = appState.units.find(u => u.id === unitId);
+      if (!unit) return;
+
+      document.getElementById('detailUnitId').value = unit.id;
+      document.getElementById('detailModalTitle').textContent = `โปรไฟล์หินเจียร · รหัส ${unit.code}`;
+      document.getElementById('detailCodeInput').value = unit.code;
+      document.getElementById('detailLineSelect').value = unit.line;
+      document.getElementById('detailStatusSelect').value = unit.status;
+      document.getElementById('detailRepairDateInput').value = unit.sentDate || todayISO();
+      document.getElementById('detailNoteInput').value = unit.note || '';
+
+      const unitHist = appState.repairHistory.filter(h => h.unitId === unit.id || h.code === unit.code);
+      const histContainer = document.getElementById('detailUnitHistoryList');
+      if (unitHist.length > 0) {
+        histContainer.innerHTML = `
+          <div class="form-label" style="margin-bottom:6px;">ประวัติการซ่อมของรหัส ${escapeHtml(unit.code)} (${unitHist.length} ครั้ง)</div>
+          ${unitHist.map(h => `
+            <div class="history-card" style="padding:8px 10px; margin-bottom:6px;">
+              <div style="font-size:12px; color:#e2e8f0;">
+                ส่งซ่อม ${formatThaiDate(h.sentDate)} → รับคืน ${formatThaiDate(h.returnedDate)}
+              </div>
+              <div style="font-size:11px; color:#94a3b8;">${escapeHtml(h.returnNote || '-')}</div>
+            </div>
+          `).join('')}
+        `;
+      } else {
+        histContainer.innerHTML = `<div style="font-size:12px; color:#94a3b8;">ยังไม่มีประวัติการซ่อมสำหรับรหัสนี้</div>`;
+      }
+
+      document.getElementById('unitDetailModal').classList.add('show');
+    }
+
+    function saveUnitDetail() {
+      const id = document.getElementById('detailUnitId').value;
+      const unit = appState.units.find(u => u.id === id);
+      if (!unit) return;
+
+      const newCode = document.getElementById('detailCodeInput').value.trim().toUpperCase();
+      const newLine = document.getElementById('detailLineSelect').value;
+      const newStatus = document.getElementById('detailStatusSelect').value;
+      const newSentDate = document.getElementById('detailRepairDateInput').value;
+      const newNote = document.getElementById('detailNoteInput').value.trim();
+
+      if (!newCode) {
+        showToast('กรุณากรอกรหัสหินเจียร');
+        return;
+      }
+
+      unit.code = newCode;
+      unit.line = newLine;
+      unit.status = newStatus;
+      unit.note = newNote;
+
+      if (newStatus === 'repair') {
+        unit.sentDate = newSentDate || todayISO();
+      } else if (newStatus === 'usable') {
+        unit.sentDate = '';
+        unit.repairNote = '';
+      }
+
+      saveState();
+      closeModal('unitDetailModal');
+      renderPage2();
+      showToast(`บันทึกข้อมูลรหัส ${unit.code} แล้ว`);
+    }
+
+    /* Add New Unit */
+    function openAddUnitModal() {
+      document.getElementById('newUnitCode').value = '';
+      document.getElementById('newUnitLine').value = 'A';
+      document.getElementById('newUnitStatus').value = 'usable';
+      document.getElementById('addUnitModal').classList.add('show');
+    }
+
+    function createNewUnit() {
+      const code = document.getElementById('newUnitCode').value.trim().toUpperCase();
+      const line = document.getElementById('newUnitLine').value;
+      const status = document.getElementById('newUnitStatus').value;
+
+      if (!code) {
+        showToast('กรุณากรอกรหัสหินเจียร');
+        return;
+      }
+
+      const newUnit = {
+        id: `u-${Date.now()}-${Math.random().toString(36).slice(2, 5)}`,
+        code,
+        line,
+        status,
+        sentDate: status === 'repair' ? todayISO() : '',
+        repairNote: status === 'repair' ? 'ส่งซ่อม' : '',
+        note: ''
+      };
+
+      appState.units.push(newUnit);
+      saveState();
+      closeModal('addUnitModal');
+      renderPage2();
+      showToast(`เพิ่มรหัส ${code} ใน Line ${line} แล้ว`);
+    }
+
+    function closeModal(modalId) {
+      const el = document.getElementById(modalId);
+      if (el) el.classList.remove('show');
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    // Initialize app safely
+    document.addEventListener('DOMContentLoaded', function() {
+      loadState();
+      refreshCounts();
+    });
+  </script>
+</body>
+                </html>
