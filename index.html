@@ -11,25 +11,9 @@
     :root {
       --bg-dark: #071122;
       --bg-card: #0e1e38;
-      --bg-card-2: #14284a;
       --text-main: #f8fafc;
       --text-muted: #94a3b8;
       --border-subtle: rgba(148, 163, 184, 0.2);
-
-      --green-1: #4ade80;
-      --green-2: #16a34a;
-      --green-3: #052e16;
-
-      --amber-1: #fde047;
-      --amber-2: #f59e0b;
-      --amber-3: #451a03;
-
-      --blue-1: #67e8f9;
-      --blue-2: #0284c7;
-      --blue-3: #082f49;
-
-      --red-1: #fca5a5;
-      --red-2: #ef4444;
     }
 
     * {
@@ -109,15 +93,16 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 8px;
+      gap: 6px;
+      flex-wrap: wrap;
     }
 
     .cover-tool-btn {
-      background: rgba(15, 23, 42, 0.78);
+      background: rgba(15, 23, 42, 0.82);
       border: 1px solid rgba(148, 163, 184, 0.35);
       color: #e2e8f0;
       border-radius: 999px;
-      padding: 6px 12px;
+      padding: 6px 11px;
       font-size: 12px;
       font-weight: 600;
       font-family: 'Kanit', sans-serif;
@@ -125,7 +110,13 @@
       backdrop-filter: blur(8px);
       display: inline-flex;
       align-items: center;
-      gap: 5px;
+      gap: 4px;
+    }
+
+    .cover-tool-btn.unlocked {
+      border-color: #4ade80;
+      color: #86efac;
+      background: rgba(20, 83, 45, 0.65);
     }
 
     .cover-tool-btn:active {
@@ -199,7 +190,6 @@
       text-shadow: 0 2px 4px rgba(0, 0, 0, 0.9);
     }
 
-    /* Center Grinder Visual Showcase */
     .grinder-showcase {
       position: relative;
       height: 185px;
@@ -227,7 +217,6 @@
       filter: drop-shadow(0 14px 20px rgba(0, 0, 0, 0.85));
     }
 
-    /* 3 Glowing Status Buttons on Cover */
     .cover-actions {
       display: flex;
       flex-direction: column;
@@ -302,7 +291,6 @@
       white-space: nowrap;
     }
 
-    /* Green Button */
     .btn-green .neon-badge-circle {
       background: radial-gradient(circle at 32% 28%, #bbf7d0, #22c55e 55%, #14532d 100%);
       box-shadow: 0 0 18px rgba(74, 222, 128, 0.9), inset 0 2px 6px rgba(255, 255, 255, 0.8);
@@ -314,7 +302,6 @@
       box-shadow: 0 0 16px rgba(34, 197, 94, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.45);
     }
 
-    /* Amber/Gold Button */
     .btn-amber .neon-badge-circle {
       background: radial-gradient(circle at 32% 28%, #fef08a, #f59e0b 58%, #78350f 100%);
       box-shadow: 0 0 18px rgba(251, 191, 36, 0.9), inset 0 2px 6px rgba(255, 255, 255, 0.85);
@@ -326,7 +313,6 @@
       box-shadow: 0 0 16px rgba(245, 158, 11, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.45);
     }
 
-    /* Cyan/Blue Button */
     .btn-blue .neon-badge-circle {
       background: radial-gradient(circle at 32% 28%, #cffafe, #06b6d4 58%, #164e63 100%);
       box-shadow: 0 0 18px rgba(34, 211, 238, 0.9), inset 0 2px 6px rgba(255, 255, 255, 0.85);
@@ -381,9 +367,6 @@
       font-weight: 600;
       font-size: 13px;
       cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
     }
 
     .p2-title-box {
@@ -423,6 +406,29 @@
       cursor: pointer;
     }
 
+    .lock-banner-strip {
+      margin: 10px 14px 0;
+      padding: 8px 12px;
+      border-radius: 10px;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .lock-strip-locked {
+      background: rgba(245, 158, 11, 0.14);
+      border: 1px solid rgba(251, 191, 36, 0.4);
+      color: #fde68a;
+    }
+
+    .lock-strip-unlocked {
+      background: rgba(34, 197, 94, 0.14);
+      border: 1px solid rgba(74, 222, 128, 0.4);
+      color: #86efac;
+    }
+
     .p2-tabs {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -449,28 +455,24 @@
       background: linear-gradient(135deg, #16a34a, #15803d);
       color: #ffffff;
       border-color: #86efac;
-      box-shadow: 0 4px 14px rgba(34, 197, 94, 0.35);
     }
 
     .p2-tab-btn.active-repair {
       background: linear-gradient(135deg, #f59e0b, #d97706);
       color: #090d16;
       border-color: #fde047;
-      box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
     }
 
     .p2-tab-btn.active-all {
       background: linear-gradient(135deg, #0284c7, #0369a1);
       color: #ffffff;
       border-color: #67e8f9;
-      box-shadow: 0 4px 14px rgba(14, 165, 233, 0.35);
     }
 
     .p2-tab-btn.active-history {
       background: linear-gradient(135deg, #7c3aed, #5b21b6);
       color: #ffffff;
       border-color: #c4b5fd;
-      box-shadow: 0 4px 14px rgba(139, 92, 246, 0.35);
     }
 
     .p2-body {
@@ -651,9 +653,9 @@
     }
 
     .btn-to-repair {
-      background: rgba(245, 158, 11, 0.18);
+      background: rgba(245, 158, 11, 0.22);
       color: #fde047;
-      border: 1px solid rgba(251, 191, 36, 0.5);
+      border: 1px solid rgba(251, 191, 36, 0.55);
     }
 
     .btn-done-repair {
@@ -662,7 +664,6 @@
       box-shadow: 0 3px 10px rgba(34, 197, 94, 0.35);
     }
 
-    /* Table for All / Line Summary */
     .line-table-card {
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
@@ -710,22 +711,10 @@
       border-bottom: none;
     }
 
-    .num-badge-green {
-      color: #86efac;
-      font-weight: 700;
-    }
+    .num-badge-green { color: #86efac; font-weight: 700; }
+    .num-badge-red { color: #fca5a5; font-weight: 700; }
+    .num-badge-amber { color: #fde047; font-weight: 700; }
 
-    .num-badge-red {
-      color: #fca5a5;
-      font-weight: 700;
-    }
-
-    .num-badge-amber {
-      color: #fde047;
-      font-weight: 700;
-    }
-
-    /* History Card */
     .history-card {
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
@@ -781,7 +770,6 @@
       margin-top: 4px;
     }
 
-    /* Modal */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -911,13 +899,17 @@
       <div class="cover-content">
         <div>
           <div class="cover-topbar">
-            <label class="cover-tool-btn" for="coverUploadInput">
-              🖼️ เปลี่ยนรูปปก
+            <label class="cover-tool-btn" onclick="handleCoverUploadClick(event)">
+              🖼️ เปลี่ยนปก
             </label>
             <input type="file" id="coverUploadInput" accept="image/*" class="hidden" onchange="handleCoverUpload(event)" />
 
+            <button type="button" id="coverLockBtn" class="cover-tool-btn" onclick="toggleAdminAuth()">
+              🔒 ล็อกรับคืน/แก้ข้อมูล
+            </button>
+
             <button type="button" class="cover-tool-btn" onclick="openPage2('history')">
-              📜 ประวัติซ่อม (<span id="coverHistoryCount">0</span>)
+              📜 ประวัติ (<span id="coverHistoryCount">0</span>)
             </button>
           </div>
 
@@ -934,7 +926,6 @@
             <div class="spark-glow"></div>
             <div class="grinder-svg-wrap">
               <svg viewBox="0 0 420 205" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-                <!-- Sparks -->
                 <g stroke="#fbbf24" stroke-width="2.4" stroke-linecap="round">
                   <line x1="88" y1="138" x2="36" y2="112" />
                   <line x1="92" y1="145" x2="28" y2="144" />
@@ -948,24 +939,18 @@
                   <circle cx="58" cy="175" r="2.5" />
                 </g>
 
-                <!-- Grinding Disc -->
                 <ellipse cx="96" cy="154" rx="56" ry="18" fill="#1e293b" stroke="#64748b" stroke-width="2" />
                 <ellipse cx="96" cy="151" rx="46" ry="13" fill="#334155" stroke="#94a3b8" stroke-width="1.5" />
                 <ellipse cx="96" cy="150" rx="14" ry="5" fill="#dc2626" />
 
-                <!-- Guard -->
                 <path d="M72 118 Q128 112 146 144 L92 148 Q68 142 72 118 Z" fill="#475569" stroke="#cbd5e1" stroke-width="2" />
 
-                <!-- Gear Head -->
                 <path d="M118 96 L186 86 L192 138 L122 142 Q106 122 118 96 Z" fill="url(#metalHead)" stroke="#e2e8f0" stroke-width="2" />
                 <rect x="136" y="76" width="32" height="14" rx="4" fill="#94a3b8" stroke="#f8fafc" stroke-width="1.5" />
 
-                <!-- Side Handle -->
                 <path d="M156 126 L186 164 L214 152 L178 114 Z" fill="#1e293b" stroke="#64748b" stroke-width="2" />
 
-                <!-- Main Blue Motor Body -->
                 <rect x="186" y="88" width="138" height="48" rx="12" fill="url(#blueMotor)" stroke="#7dd3fc" stroke-width="2" />
-                <!-- Vent slots -->
                 <g fill="#082f49">
                   <rect x="206" y="96" width="5" height="18" rx="2" />
                   <rect x="215" y="96" width="5" height="18" rx="2" />
@@ -973,7 +958,6 @@
                   <rect x="233" y="96" width="5" height="18" rx="2" />
                 </g>
 
-                <!-- Rear Grip & Cord -->
                 <rect x="322" y="94" width="54" height="36" rx="10" fill="#1e293b" stroke="#94a3b8" stroke-width="2" />
                 <path d="M376 112 Q402 112 406 145 Q408 168 388 182" fill="none" stroke="#0f172a" stroke-width="7" stroke-linecap="round" />
                 <path d="M376 112 Q402 112 406 145 Q408 168 388 182" fill="none" stroke="#475569" stroke-width="2.5" stroke-linecap="round" />
@@ -995,7 +979,6 @@
           </div>
         </div>
 
-        <!-- 3 Glowing Links to Page 2 -->
         <div class="cover-actions">
           <button type="button" class="neon-pill-btn btn-green" onclick="openPage2('usable')">
             <div class="neon-badge-circle">
@@ -1061,6 +1044,13 @@
         </button>
       </div>
 
+      <div id="p2LockStrip" class="lock-banner-strip lock-strip-locked">
+        <span id="p2LockStatusText">🛠️ ทีมงานกด "แจ้งซ่อม" ได้เลย · รับคืน/แก้ข้อมูลต้องใส่ PIN</span>
+        <button type="button" id="p2LockActionBtn" class="cover-tool-btn" style="padding:4px 10px; font-size:11px;" onclick="toggleAdminAuth()">
+          ปลดล็อก PIN
+        </button>
+      </div>
+
       <div class="p2-tabs">
         <button type="button" id="tabBtn-usable" class="p2-tab-btn" onclick="switchPage2Tab('usable')">
           ใช้งานได้<br><span id="tabUsableNum">(11)</span>
@@ -1080,22 +1070,37 @@
     </section>
   </div>
 
-  <!-- Modal: Send to Repair -->
+  <!-- Modal: PIN Unlock -->
+  <div id="pinModal" class="modal-backdrop">
+    <div class="modal-card">
+      <h3 class="modal-title">ปลดล็อกโหมดรับคืน / แก้ไขข้อมูล</h3>
+      <div class="form-group">
+        <label class="form-label">กรอกรหัส PIN ผู้ดูแล</label>
+        <input type="password" id="pinCodeInput" class="form-input" inputmode="numeric" placeholder="กรอกรหัส PIN" />
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn-cancel-modal" onclick="closeModal('pinModal')">ยกเลิก</button>
+        <button type="button" class="btn-primary-save" onclick="verifyAdminPin()">ปลดล็อก</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Send to Repair (Open for Team!) -->
   <div id="sendRepairModal" class="modal-backdrop">
     <div class="modal-card">
-      <h3 class="modal-title" id="sendRepairModalTitle">ส่งซ่อมหินเจียร</h3>
+      <h3 class="modal-title" id="sendRepairModalTitle">แจ้งซ่อมหินเจียร</h3>
       <input type="hidden" id="sendRepairUnitId" />
       <div class="form-group">
-        <label class="form-label">วันที่ส่งซ่อม</label>
+        <label class="form-label">วันที่แจ้งซ่อม</label>
         <input type="date" id="sendRepairDateInput" class="form-input" />
       </div>
       <div class="form-group">
-        <label class="form-label">อาการเสีย / รายละเอียดส่งซ่อม</label>
-        <textarea id="sendRepairNoteInput" rows="2" class="form-textarea" placeholder="เช่น ทุ่นไหม้, แปรงถ่านหมด, สวิตช์ค้าง"></textarea>
+        <label class="form-label">ผู้แจ้ง / อาการเสีย</label>
+        <textarea id="sendRepairNoteInput" rows="2" class="form-textarea" placeholder="เช่น ช่าง... แจ้ง: ทุ่นไหม้, แปรงถ่านหมด, สายไฟขาด"></textarea>
       </div>
       <div class="modal-actions">
         <button type="button" class="btn-cancel-modal" onclick="closeModal('sendRepairModal')">ยกเลิก</button>
-        <button type="button" class="btn-primary-save" onclick="confirmSendRepair()">ยืนยันส่งซ่อม</button>
+        <button type="button" class="btn-primary-save" onclick="confirmSendRepair()">ยืนยันแจ้งซ่อม</button>
       </div>
     </div>
   </div>
@@ -1150,7 +1155,7 @@
           <option value="broken">ใช้ไม่ได้</option>
         </select>
       </div>
-      <div id="detailRepairDateGroup" class="form-group">
+      <div class="form-group">
         <label class="form-label">วันที่ส่งซ่อม</label>
         <input type="date" id="detailRepairDateInput" class="form-input" />
       </div>
@@ -1161,7 +1166,7 @@
       <div id="detailUnitHistoryList" style="margin-top:10px;"></div>
       <div class="modal-actions">
         <button type="button" class="btn-cancel-modal" onclick="closeModal('unitDetailModal')">ปิด</button>
-        <button type="button" class="btn-primary-save" onclick="saveUnitDetail()">บันทึกข้อมูล</button>
+        <button type="button" id="detailSaveBtn" class="btn-primary-save" onclick="saveUnitDetail()">บันทึกข้อมูล</button>
       </div>
     </div>
   </div>
@@ -1204,9 +1209,13 @@
   <div id="toastBox" class="toast-box"></div>
 
   <script>
+    const ADMIN_PIN = '2532';
     const STORAGE_KEY = 'BAO_SAKON_GRINDER_V2';
     const COVER_IMG_KEY = 'BAO_SAKON_GRINDER_COVER_V2';
     const LINE_ORDER = ['A', 'B', 'C', 'D', 'G', 'I', 'K'];
+
+    let isAdminUnlocked = false;
+    let pendingAfterUnlockAction = null;
 
     function todayISO() {
       const now = new Date();
@@ -1243,10 +1252,6 @@
 
     function getDefaultState() {
       const t = todayISO();
-      // 16 units matching Page 2 note:
-      // Repair (5): A1, A2, B1, D1, D2
-      // Usable (11): B2, C1, C2, D3, G1, G2, I1, I2, K1, K2, K3
-      // Line counts: A=2, B=2, C=2, D=3, G=2, I=2, K=3 => Total 16
       const units = [
         { id: 'u-a1', code: 'A1', line: 'A', status: 'repair', sentDate: t, repairNote: 'ส่งซ่อมบำรุง', note: '' },
         { id: 'u-a2', code: 'A2', line: 'A', status: 'repair', sentDate: t, repairNote: 'ส่งซ่อมบำรุง', note: '' },
@@ -1266,10 +1271,7 @@
         { id: 'u-k3', code: 'K3', line: 'K', status: 'usable', sentDate: '', repairNote: '', note: '' }
       ];
 
-      return {
-        units,
-        repairHistory: []
-      };
+      return { units, repairHistory: [] };
     }
 
     function normalizeState(raw) {
@@ -1288,10 +1290,7 @@
       }));
 
       const cleanHistory = Array.isArray(raw.repairHistory) ? raw.repairHistory : [];
-      return {
-        units: cleanUnits,
-        repairHistory: cleanHistory
-      };
+      return { units: cleanUnits, repairHistory: cleanHistory };
     }
 
     let appState = getDefaultState();
@@ -1300,11 +1299,7 @@
     function loadState() {
       try {
         const saved = localStorage.getItem(STORAGE_KEY);
-        if (saved) {
-          appState = normalizeState(JSON.parse(saved));
-        } else {
-          appState = getDefaultState();
-        }
+        appState = saved ? normalizeState(JSON.parse(saved)) : getDefaultState();
       } catch (e) {
         appState = getDefaultState();
       }
@@ -1315,9 +1310,7 @@
     function saveState() {
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
-      } catch (e) {
-        // ignore storage quota errors
-      }
+      } catch (e) {}
     }
 
     function loadCoverImage() {
@@ -1327,9 +1320,15 @@
         if (el) {
           el.style.backgroundImage = imgData ? `url("${imgData}")` : 'none';
         }
-      } catch (e) {
-        // ignore
-      }
+      } catch (e) {}
+    }
+
+    function handleCoverUploadClick(event) {
+      event.preventDefault();
+      requireAdmin(() => {
+        const inp = document.getElementById('coverUploadInput');
+        if (inp) inp.click();
+      });
     }
 
     function handleCoverUpload(event) {
@@ -1337,27 +1336,101 @@
       if (!file) return;
       const reader = new FileReader();
       reader.onload = function(e) {
-        const result = e.target.result;
         try {
-          localStorage.setItem(COVER_IMG_KEY, result);
-        } catch (err) {
-          // ignore
-        }
+          localStorage.setItem(COVER_IMG_KEY, e.target.result);
+        } catch (err) {}
         loadCoverImage();
         showToast('อัปเดตรูปหน้าปกเรียบร้อยแล้ว');
       };
       reader.readAsDataURL(file);
     }
 
-    function resetDefaultData() {
-      if (!confirm('รีเซ็ตข้อมูลหินเจียรกลับเป็นค่าเริ่มต้นตามบันทึกหน้า 2 หรือไม่?')) return;
-      appState = getDefaultState();
-      saveState();
-      refreshCounts();
+    function requireAdmin(callback) {
+      if (isAdminUnlocked) {
+        callback();
+        return;
+      }
+      pendingAfterUnlockAction = callback;
+      const input = document.getElementById('pinCodeInput');
+      if (input) input.value = '';
+      document.getElementById('pinModal').classList.add('show');
+      setTimeout(() => {
+        if (input) input.focus();
+      }, 100);
+    }
+
+    function verifyAdminPin() {
+      const input = document.getElementById('pinCodeInput');
+      const val = input ? input.value.trim() : '';
+      if (val !== ADMIN_PIN) {
+        showToast('รหัส PIN ไม่ถูกต้อง');
+        return;
+      }
+      isAdminUnlocked = true;
+      closeModal('pinModal');
+      updateAuthUI();
+      showToast('ปลดล็อกโหมดรับคืน/แก้ไขเรียบร้อย');
+      if (typeof pendingAfterUnlockAction === 'function') {
+        const fn = pendingAfterUnlockAction;
+        pendingAfterUnlockAction = null;
+        fn();
+      }
+    }
+
+    function toggleAdminAuth() {
+      if (isAdminUnlocked) {
+        isAdminUnlocked = false;
+        updateAuthUI();
+        showToast('ล็อกโหมดรับคืน/แก้ไขแล้ว (ทีมงานยังแจ้งซ่อมได้)');
+      } else {
+        requireAdmin(() => {});
+      }
+    }
+
+    function updateAuthUI() {
+      const coverBtn = document.getElementById('coverLockBtn');
+      const strip = document.getElementById('p2LockStrip');
+      const stripText = document.getElementById('p2LockStatusText');
+      const stripBtn = document.getElementById('p2LockActionBtn');
+
+      if (coverBtn) {
+        if (isAdminUnlocked) {
+          coverBtn.textContent = '🔓 ปลดล็อกรับคืน/แก้';
+          coverBtn.classList.add('unlocked');
+        } else {
+          coverBtn.textContent = '🔒 ล็อกรับคืน/แก้';
+          coverBtn.classList.remove('unlocked');
+        }
+      }
+
+      if (strip && stripText && stripBtn) {
+        if (isAdminUnlocked) {
+          strip.className = 'lock-banner-strip lock-strip-unlocked';
+          stripText.textContent = '🔓 ปลดล็อกแล้ว · แจ้งซ่อม รับกลับคืน และแก้ไขข้อมูลได้';
+          stripBtn.textContent = 'ล็อกกลับ';
+        } else {
+          strip.className = 'lock-banner-strip lock-strip-locked';
+          stripText.textContent = '🛠️ ทีมงานกด "แจ้งซ่อม" ได้เลย · รับคืน/แก้ข้อมูลต้องใส่ PIN';
+          stripBtn.textContent = 'ปลดล็อก PIN';
+        }
+      }
+
       if (!document.getElementById('page2System').classList.contains('hidden')) {
         renderPage2();
       }
-      showToast('รีเซ็ตข้อมูลเรียบร้อยแล้ว');
+    }
+
+    function resetDefaultData() {
+      requireAdmin(() => {
+        if (!confirm('รีเซ็ตข้อมูลหินเจียรกลับเป็นค่าเริ่มต้นตามบันทึกหน้า 2 หรือไม่?')) return;
+        appState = getDefaultState();
+        saveState();
+        refreshCounts();
+        if (!document.getElementById('page2System').classList.contains('hidden')) {
+          renderPage2();
+        }
+        showToast('รีเซ็ตข้อมูลเรียบร้อยแล้ว');
+      });
     }
 
     function showToast(msg) {
@@ -1393,7 +1466,6 @@
       setTxt('tabHistoryNum', `(${historyCount})`);
     }
 
-    /* Navigation between Page 1 (Cover) and Page 2 (System) */
     function openPage2(targetTab) {
       currentTab = targetTab || 'usable';
       const p1 = document.getElementById('page1Cover');
@@ -1401,7 +1473,7 @@
       if (p1) p1.classList.add('hidden');
       if (p2) p2.classList.remove('hidden');
       window.scrollTo({ top: 0, behavior: 'instant' });
-      refreshCounts();
+      updateAuthUI();
       switchPage2Tab(currentTab);
     }
 
@@ -1411,7 +1483,7 @@
       if (p2) p2.classList.add('hidden');
       if (p1) p1.classList.remove('hidden');
       window.scrollTo({ top: 0, behavior: 'instant' });
-      refreshCounts();
+      updateAuthUI();
     }
 
     function switchPage2Tab(tabName) {
@@ -1464,7 +1536,7 @@
               </div>
             </div>
             <button type="button" class="action-mini-btn btn-to-repair" onclick="openSendRepairModal('${u.id}')">
-              ส่งซ่อม
+              แจ้งซ่อม
             </button>
           </div>
         `).join('')
@@ -1477,7 +1549,7 @@
               <div style="font-family:'Kanit',sans-serif; font-weight:800; font-size:17px; color:#86efac;">
                 สถานะที่ใช้งานได้
               </div>
-              <div style="font-size:12px; color:#cbd5e1;">พร้อมใช้งานบนไลน์ผลิต</div>
+              <div style="font-size:12px; color:#cbd5e1;">พร้อมใช้งานบนไลน์ผลิต · กด "แจ้งซ่อม" ได้ทันที</div>
             </div>
             <div style="font-family:'Kanit',sans-serif; font-weight:900; font-size:28px; color:#4ade80;">
               ${list.length} <span style="font-size:14px;">ตัว</span>
@@ -1511,12 +1583,12 @@
                   </div>
                   <div class="unit-sub">Line ${escapeHtml(u.line)}${u.repairNote ? ` · ${escapeHtml(u.repairNote)}` : ''}</div>
                   <div class="unit-date-tag">
-                    📅 ส่งซ่อม: ${sentLabel}${daysWait !== null ? ` (${daysWait} วัน)` : ''}
+                    📅 แจ้งซ่อม: ${sentLabel}${daysWait !== null ? ` (${daysWait} วัน)` : ''}
                   </div>
                 </div>
               </div>
               <button type="button" class="action-mini-btn btn-done-repair" onclick="openReturnRepairModal('${u.id}')">
-                ✓ ซ่อมเสร็จ
+                ${isAdminUnlocked ? '✓ ซ่อมเสร็จ' : '🔒 ซ่อมเสร็จ'}
               </button>
             </div>
           `;
@@ -1530,7 +1602,7 @@
               <div style="font-family:'Kanit',sans-serif; font-weight:800; font-size:17px; color:#fde047;">
                 กำลังส่งซ่อม (รวม)
               </div>
-              <div style="font-size:12px; color:#cbd5e1;">แสดงวันที่ส่งซ่อมและรับกลับคืนเข้าประวัติ</div>
+              <div style="font-size:12px; color:#cbd5e1;">แสดงวันที่แจ้งซ่อมและรับกลับคืนเข้าประวัติ</div>
             </div>
             <div style="font-family:'Kanit',sans-serif; font-weight:900; font-size:28px; color:#fbbf24;">
               ${list.length} <span style="font-size:14px;">ตัว</span>
@@ -1576,12 +1648,12 @@
         const stClass = u.status === 'usable' ? 'pill-usable' : (u.status === 'repair' ? 'pill-repair' : 'pill-broken');
         const boxClass = u.status === 'usable' ? 'code-usable' : (u.status === 'repair' ? 'code-repair' : 'code-broken');
         const dateInfo = u.status === 'repair' && u.sentDate
-          ? `<div class="unit-date-tag">📅 ส่งซ่อม: ${formatThaiDate(u.sentDate)}</div>`
+          ? `<div class="unit-date-tag">📅 แจ้งซ่อม: ${formatThaiDate(u.sentDate)}</div>`
           : '';
 
         return `
-          <div class="unit-card" onclick="openUnitDetailModal('${u.id}')">
-            <div class="unit-left">
+          <div class="unit-card">
+            <div class="unit-left" onclick="openUnitDetailModal('${u.id}')">
               <div class="unit-code-box ${boxClass}">
                 <span>${escapeHtml(u.code)}</span>
               </div>
@@ -1594,7 +1666,11 @@
                 ${dateInfo}
               </div>
             </div>
-            <span style="font-size:12px; color:#94a3b8;">แก้ไข ›</span>
+            ${
+              u.status === 'usable'
+                ? `<button type="button" class="action-mini-btn btn-to-repair" onclick="openSendRepairModal('${u.id}')">แจ้งซ่อม</button>`
+                : `<span style="font-size:12px; color:#94a3b8;" onclick="openUnitDetailModal('${u.id}')">${isAdminUnlocked ? 'แก้ไข ›' : 'ดู ›'}</span>`
+            }
           </div>
         `;
       }).join('');
@@ -1639,7 +1715,7 @@
         </div>
 
         <div style="font-family:'Kanit',sans-serif; font-weight:700; font-size:15px; margin:12px 0 8px; color:#e2e8f0;">
-          รายการหินเจียรทั้งหมด (${appState.units.length} ตัว) — แตะเพื่อแก้ไข
+          รายการหินเจียรทั้งหมด (${appState.units.length} ตัว)
         </div>
         ${allCards}
       `;
@@ -1656,7 +1732,7 @@
             <span class="history-badge-open">กำลังส่งซ่อมอยู่</span>
           </div>
           <div class="history-dates">
-            📅 <strong>วันที่ส่งซ่อม:</strong> ${formatThaiDate(u.sentDate || todayISO())} · <strong>รับกลับคืน:</strong> ยังไม่รับคืน
+            📅 <strong>วันที่แจ้งซ่อม:</strong> ${formatThaiDate(u.sentDate || todayISO())} · <strong>รับกลับคืน:</strong> ยังไม่รับคืน
           </div>
           ${u.repairNote ? `<div class="history-note">อาการ: ${escapeHtml(u.repairNote)}</div>` : ''}
         </div>
@@ -1672,7 +1748,7 @@
                 <span class="history-badge-done">รับกลับคืนแล้ว</span>
               </div>
               <div class="history-dates">
-                📅 <strong>ส่งซ่อม:</strong> ${formatThaiDate(h.sentDate)} → <strong>รับกลับคืน:</strong> ${formatThaiDate(h.returnedDate)}
+                📅 <strong>แจ้งซ่อม:</strong> ${formatThaiDate(h.sentDate)} → <strong>รับกลับคืน:</strong> ${formatThaiDate(h.returnedDate)}
                 ${days !== null ? ` <span style="color:#86efac;">(${days} วัน)</span>` : ''}
               </div>
               <div class="history-note">
@@ -1705,12 +1781,11 @@
       `;
     }
 
-    /* Send to Repair Flow */
     function openSendRepairModal(unitId) {
       const unit = appState.units.find(u => u.id === unitId);
       if (!unit) return;
       document.getElementById('sendRepairUnitId').value = unit.id;
-      document.getElementById('sendRepairModalTitle').textContent = `ส่งซ่อมรหัส ${unit.code} (Line ${unit.line})`;
+      document.getElementById('sendRepairModalTitle').textContent = `แจ้งซ่อมรหัส ${unit.code} (Line ${unit.line})`;
       document.getElementById('sendRepairDateInput').value = unit.sentDate || todayISO();
       document.getElementById('sendRepairNoteInput').value = unit.repairNote || '';
       document.getElementById('sendRepairModal').classList.add('show');
@@ -1726,36 +1801,37 @@
 
       unit.status = 'repair';
       unit.sentDate = sentDate;
-      unit.repairNote = repairNote || 'ส่งซ่อม';
+      unit.repairNote = repairNote || 'แจ้งซ่อม';
 
       saveState();
       closeModal('sendRepairModal');
       renderPage2();
-      showToast(`บันทึกส่งซ่อม ${unit.code} วันที่ ${formatThaiDate(sentDate)}`);
+      showToast(`บันทึกแจ้งซ่อม ${unit.code} วันที่ ${formatThaiDate(sentDate)}`);
     }
 
-    /* Return from Repair Flow */
     function openReturnRepairModal(unitId) {
-      const unit = appState.units.find(u => u.id === unitId);
-      if (!unit) return;
-      const sentD = unit.sentDate || todayISO();
-      const retD = todayISO();
-      const days = calcDaysBetween(sentD, retD);
+      requireAdmin(() => {
+        const unit = appState.units.find(u => u.id === unitId);
+        if (!unit) return;
+        const sentD = unit.sentDate || todayISO();
+        const retD = todayISO();
+        const days = calcDaysBetween(sentD, retD);
 
-      document.getElementById('returnRepairUnitId').value = unit.id;
-      document.getElementById('returnRepairModalTitle').textContent = `รับกลับคืนรหัส ${unit.code} (Line ${unit.line})`;
-      document.getElementById('returnRepairDateInput').value = retD;
-      document.getElementById('returnRepairNoteInput').value = '';
+        document.getElementById('returnRepairUnitId').value = unit.id;
+        document.getElementById('returnRepairModalTitle').textContent = `รับกลับคืนรหัส ${unit.code} (Line ${unit.line})`;
+        document.getElementById('returnRepairDateInput').value = retD;
+        document.getElementById('returnRepairNoteInput').value = '';
 
-      document.getElementById('returnRepairSummaryBox').innerHTML = `
-        <div style="font-size:13px; color:#e2e8f0;">
-          📅 <strong>วันที่ส่งซ่อม:</strong> ${formatThaiDate(sentD)}
-          ${days !== null ? `<span style="color:#fde047;">(รวม ${days} วัน)</span>` : ''}
-        </div>
-        ${unit.repairNote ? `<div style="font-size:12px; color:#94a3b8; margin-top:3px;">อาการ: ${escapeHtml(unit.repairNote)}</div>` : ''}
-      `;
+        document.getElementById('returnRepairSummaryBox').innerHTML = `
+          <div style="font-size:13px; color:#e2e8f0;">
+            📅 <strong>วันที่แจ้งซ่อม:</strong> ${formatThaiDate(sentD)}
+            ${days !== null ? `<span style="color:#fde047;">(รวม ${days} วัน)</span>` : ''}
+          </div>
+          ${unit.repairNote ? `<div style="font-size:12px; color:#94a3b8; margin-top:3px;">อาการ: ${escapeHtml(unit.repairNote)}</div>` : ''}
+        `;
 
-      document.getElementById('returnRepairModal').classList.add('show');
+        document.getElementById('returnRepairModal').classList.add('show');
+      });
     }
 
     function confirmReturnRepair() {
@@ -1790,7 +1866,6 @@
       showToast(`รับกลับคืน ${unit.code} วันที่ ${formatThaiDate(returnedDate)} แล้ว`);
     }
 
-    /* Unit Detail & Edit */
     function openUnitDetailModal(unitId) {
       const unit = appState.units.find(u => u.id === unitId);
       if (!unit) return;
@@ -1803,6 +1878,14 @@
       document.getElementById('detailRepairDateInput').value = unit.sentDate || todayISO();
       document.getElementById('detailNoteInput').value = unit.note || '';
 
+      const disabled = !isAdminUnlocked;
+      document.getElementById('detailCodeInput').disabled = disabled;
+      document.getElementById('detailLineSelect').disabled = disabled;
+      document.getElementById('detailStatusSelect').disabled = disabled;
+      document.getElementById('detailRepairDateInput').disabled = disabled;
+      document.getElementById('detailNoteInput').disabled = disabled;
+      document.getElementById('detailSaveBtn').classList.toggle('hidden', disabled);
+
       const unitHist = appState.repairHistory.filter(h => h.unitId === unit.id || h.code === unit.code);
       const histContainer = document.getElementById('detailUnitHistoryList');
       if (unitHist.length > 0) {
@@ -1811,7 +1894,7 @@
           ${unitHist.map(h => `
             <div class="history-card" style="padding:8px 10px; margin-bottom:6px;">
               <div style="font-size:12px; color:#e2e8f0;">
-                ส่งซ่อม ${formatThaiDate(h.sentDate)} → รับคืน ${formatThaiDate(h.returnedDate)}
+                แจ้งซ่อม ${formatThaiDate(h.sentDate)} → รับคืน ${formatThaiDate(h.returnedDate)}
               </div>
               <div style="font-size:11px; color:#94a3b8;">${escapeHtml(h.returnNote || '-')}</div>
             </div>
@@ -1825,45 +1908,48 @@
     }
 
     function saveUnitDetail() {
-      const id = document.getElementById('detailUnitId').value;
-      const unit = appState.units.find(u => u.id === id);
-      if (!unit) return;
+      requireAdmin(() => {
+        const id = document.getElementById('detailUnitId').value;
+        const unit = appState.units.find(u => u.id === id);
+        if (!unit) return;
 
-      const newCode = document.getElementById('detailCodeInput').value.trim().toUpperCase();
-      const newLine = document.getElementById('detailLineSelect').value;
-      const newStatus = document.getElementById('detailStatusSelect').value;
-      const newSentDate = document.getElementById('detailRepairDateInput').value;
-      const newNote = document.getElementById('detailNoteInput').value.trim();
+        const newCode = document.getElementById('detailCodeInput').value.trim().toUpperCase();
+        const newLine = document.getElementById('detailLineSelect').value;
+        const newStatus = document.getElementById('detailStatusSelect').value;
+        const newSentDate = document.getElementById('detailRepairDateInput').value;
+        const newNote = document.getElementById('detailNoteInput').value.trim();
 
-      if (!newCode) {
-        showToast('กรุณากรอกรหัสหินเจียร');
-        return;
-      }
+        if (!newCode) {
+          showToast('กรุณากรอกรหัสหินเจียร');
+          return;
+        }
 
-      unit.code = newCode;
-      unit.line = newLine;
-      unit.status = newStatus;
-      unit.note = newNote;
+        unit.code = newCode;
+        unit.line = newLine;
+        unit.status = newStatus;
+        unit.note = newNote;
 
-      if (newStatus === 'repair') {
-        unit.sentDate = newSentDate || todayISO();
-      } else if (newStatus === 'usable') {
-        unit.sentDate = '';
-        unit.repairNote = '';
-      }
+        if (newStatus === 'repair') {
+          unit.sentDate = newSentDate || todayISO();
+        } else if (newStatus === 'usable') {
+          unit.sentDate = '';
+          unit.repairNote = '';
+        }
 
-      saveState();
-      closeModal('unitDetailModal');
-      renderPage2();
-      showToast(`บันทึกข้อมูลรหัส ${unit.code} แล้ว`);
+        saveState();
+        closeModal('unitDetailModal');
+        renderPage2();
+        showToast(`บันทึกข้อมูลรหัส ${unit.code} แล้ว`);
+      });
     }
 
-    /* Add New Unit */
     function openAddUnitModal() {
-      document.getElementById('newUnitCode').value = '';
-      document.getElementById('newUnitLine').value = 'A';
-      document.getElementById('newUnitStatus').value = 'usable';
-      document.getElementById('addUnitModal').classList.add('show');
+      requireAdmin(() => {
+        document.getElementById('newUnitCode').value = '';
+        document.getElementById('newUnitLine').value = 'A';
+        document.getElementById('newUnitStatus').value = 'usable';
+        document.getElementById('addUnitModal').classList.add('show');
+      });
     }
 
     function createNewUnit() {
@@ -1876,17 +1962,16 @@
         return;
       }
 
-      const newUnit = {
+      appState.units.push({
         id: `u-${Date.now()}-${Math.random().toString(36).slice(2, 5)}`,
         code,
         line,
         status,
         sentDate: status === 'repair' ? todayISO() : '',
-        repairNote: status === 'repair' ? 'ส่งซ่อม' : '',
+        repairNote: status === 'repair' ? 'แจ้งซ่อม' : '',
         note: ''
-      };
+      });
 
-      appState.units.push(newUnit);
       saveState();
       closeModal('addUnitModal');
       renderPage2();
@@ -1907,11 +1992,11 @@
         .replace(/'/g, '&#39;');
     }
 
-    // Initialize app safely
     document.addEventListener('DOMContentLoaded', function() {
       loadState();
+      updateAuthUI();
       refreshCounts();
     });
   </script>
 </body>
-                </html>
+  </html>
